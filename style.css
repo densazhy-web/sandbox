@@ -1,0 +1,28 @@
+* {
+	margin: 0;
+}
+h1, p {
+	background-color:darkblue;
+	color:white;
+
+}
+
+.DENNIES {
+	font-family: calibri;
+	font-size:34px;
+	color: ghostwhite;
+	background-color: darkgoldenrod;
+	padding: 10px;
+	text-align: center;
+}
+
+img{
+	width:350px;
+	border-radius:25%;
+	margin-top:10px;
+}
+
+.foto{
+	display:flex;
+	justify-content: center;
+}

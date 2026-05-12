@@ -1,0 +1,199 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+     <title>TIK Belajar</title>
+</head>
+<body>
+
+     <style>
+          body{
+               margin: 0;
+          }
+          nav{
+               display:flex ;
+               padding:20px ;
+               background-color: black;
+               gap:20px ;
+               justify-content:center;
+               font-size:24px ;
+          }
+
+          a{
+               color: white;
+          }
+  
+h1, h2, p {
+  color: black;
+  text-align: center;
+  font-family: Calibri, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+#panel, .flip {
+  padding: 10px;
+  text-align: center;
+  background-color:black;
+  color: white;
+  border: solid 1px ;
+  margin: auto;
+  cursor: pointer;  
+}
+
+#panel {
+  display: none;
+  cursor: auto;
+}
+
+</style>
+
+<p class="flip" onclick="myFunction()">Click to show</p>
+
+<div id="panel">
+  <p style="color: white;">Selamat datang</p>
+  <p style="color: white;">WEB Belajar TIK Paket 4</p>
+  <p style="color:white;">With Pak Andre</p>
+</div>
+
+<script>
+function myFunction() {
+  var x = document.getElementById("panel");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+</script>
+
+
+
+<nav>
+     <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl">Home</a>
+     <a href="https://www.youtube.com/">Content</a>
+     <a href="https://www.instagram.com/">About</a>
+</nav>
+
+
+<center>
+<h1>BELAJAR TIK PAKET 4</h1>
+<h2>By : Muhammad Dennies Az-Zaini Hariyani</h2>
+<p>WEB TUGAS</p>
+<br>
+<video width="320" height="240" controls>
+  <source src="taman.mp4" type="video/mp4">
+  <source src="kebunku.mp3" type="video/mp3">
+</video>
+</center>
+<br>
+<h3>Masukan TEXT PROFIL</h3>
+<form>
+     <label for="">first name:</label>
+     <br>
+     <input type="text" id=""name=""value="">
+     <br>
+     <label for="">password:</label>
+     <br>
+     <input type="password" id=""name=""value=""> <br>
+
+     <label>
+          <input type="radio"value="male">male<br>
+     </label>
+     <label>
+     <input type="radio"value="female">female<br>
+     </label>
+
+     <radio>Muda</label>
+     <input type="checkbox">
+     <radio>Lansia</label>
+     <input type="checkbox"><br>
+
+     <label for="">MASUKAN PROFIL:</label>
+<textarea id="" name="" rows="4" cols="50">
+Ketik disini
+</textarea>
+
+
+     </form>
+
+
+     <table border = "1">
+            <tr>
+               <th colspan="6">Kelas XI</th>
+          
+          <tr>
+          <th rowspan="2">No</th>
+          <th rowspan="2">Nama</th>
+          <th rowspan="2">KELASZ</th>
+          <th colspan="4">Nilai</th>
+     </tr>
+          <tr>
+               <td>MTK </td>
+               <td>KIM</td>
+               <td>TIK</td>
+          
+          </tr>
+          <tr>
+               <td>1 </td>
+               <td>Udin</td>
+               <td>XIA</td>
+               <td>90</td>
+               <TD>91</td>
+               <td>92</td>
+          </tr>
+          <tr>
+               <td>2</td>
+               <td>Anto</td>
+               <td>XIB</td>
+               <td>93</td>
+               <td>89</td>
+               <td>93</td>
+          </tr>
+          <tr>
+               <td>3</td>
+               <td>Gatot</td>
+               <td>XIC</td>
+               <td>75</td>
+               <td>85</td>
+               <td>93</td>
+          </tr>
+     </tabel>
+     <br>
+     <table border = "1">
+          <tr>
+               <th colspan="4">Pelajaran</th>
+          </tr>
+               <td rowspan="2">MTK</td>
+               <td rowspan="2">KIM</td>
+               <td rowspan="2">TIK</td>
+          </tr>
+     </table>
+     <br>
+     <table border="1">
+          <tr>
+               <td rowspan="4">XI</td>
+          </tr>
+          <tr>
+               <td>Udin</td>
+          </tr>
+          <tr>
+               <td>Anto</td>
+          </tr>
+          <tr>
+               <td>Gatot</td>
+          </tr>
+     </table>
+     <br>
+     <Thead>
+     <tr>
+          <th>name</th>
+          <th>Last name</th>
+          <th>Class</th>
+          <th>Subject</th>
+     </tr>
+     </Thead>
+
+
+</body>
+</html>

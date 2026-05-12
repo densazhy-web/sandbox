@@ -1,0 +1,76 @@
+/* FONT & BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HERO */
+.hero {
+    background: 
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        src:;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: white;
+}
+
+/* CARD GAMBAR */
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* CARD HOVER EFFECT */
+.card {
+    transition: 0.3s;
+    border: none;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* SERVICES */
+#services .card {
+    background: white;
+}
+
+/* PROSES KERJA */
+#proses .border {
+    border-radius: 15px !important;
+    transition: 0.3s;
+}
+
+#proses .border:hover {
+    background: #0d6efd;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* JUDUL SECTION */
+h2 {
+    font-weight: bold;
+}
+
+/* BUTTON */
+button {
+    border-radius: 30px;
+    padding: 10px 25px;
+}
+
+/* RESPONSIVE SPACING */
+section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.hero {
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url('https://unsplash.com/photos/a-plan-of-a-building-with-a-circular-floor-plan-IIyMRyOGyag');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}

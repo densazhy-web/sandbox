@@ -1,0 +1,32 @@
+html {
+    scroll-behavior: smooth;
+
+/* Background body */
+body {
+    background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Text shadow biar jelas */
+.hero-section h1,
+.hero-section h2,
+.hero-section p {
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+
+/* Card hover effect */
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
